@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="tm_wallview"
+version="1.2.0"
+displayName="Tom's Monitor Wall Viewer"
+authors="LakelandCleckner"
+displayURL="https://github.com/LakelandCleckner/toms-wall-viewer"
+description='''Sneak + right-click a Tom's Peripherals monitor wall with an empty hand to open it full screen. Clicks become touches; the mouse wheel, typing and mouse hover (tm_monitor_mouse_move / tm_monitor_mouse_leave) are forwarded to the computer. Also adds the client command /tmicons, which exports item icons for the CC inv app. Needed on the server for input; players without it can still join.'''
+
+[[dependencies.tm_wallview]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tm_wallview]]
+modId="toms_peripherals"
+type="required"
+versionRange="[1.3,)"
+ordering="AFTER"
+side="BOTH"
